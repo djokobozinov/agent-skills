@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fix UI Inconsistencies"
+  short_description: "Audit and fix UI drift and duplicated components"
+  default_prompt: "Use $fix-ui-inconsistencies to audit this UI for inconsistencies and reusable components, then fix them."

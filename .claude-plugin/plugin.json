@@ -1,6 +1,7 @@
 {
   "name": "gjoko-agent-skills",
   "skills": [
+    "./skills/engineering/fix-ui-inconsistencies",
     "./skills/productivity/check-if-implemented",
     "./skills/productivity/test-ui-changes",
     "./skills/productivity/todo-stepper",

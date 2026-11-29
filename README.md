@@ -11,6 +11,7 @@ These skills are designed to be short, easy to adapt, and usable across Cursor, 
 ### User-Invoked
 
 - [`check-if-implemented`](./skills/productivity/check-if-implemented/SKILL.md) — Check whether a prompted task is already implemented in the current project.
+- [`fix-ui-inconsistencies`](./skills/engineering/fix-ui-inconsistencies/SKILL.md) — Audit the UI for inconsistencies and duplicated components, then fix them against the project's own conventions.
 - [`test-ui-changes`](./skills/productivity/test-ui-changes/SKILL.md) — Compare implemented changes with a ticket and guide manual UI testing one small step at a time.
 - [`understand-task`](./skills/productivity/understand-task/SKILL.md) — Understand a pasted task step by step before implementation.
 
@@ -29,6 +30,23 @@ npx skills@latest add djokobozinov/agent-skills
 Pick the skills you want, then choose which coding agents to install them into.
 
 ## Available Skills
+
+### Engineering
+
+#### `fix-ui-inconsistencies`
+
+Use this when a UI has drifted: hard-coded colors and spacing next to design tokens, three slightly different buttons, the same card markup copied across screens.
+
+The skill makes the agent learn the project's own conventions first, count how often each variant is used, and classify every finding as drift, a split that needs your decision, an intentional exception, or a missing convention. It then fixes the clear drift, extracts a shared component only when the duplication really earns it, and verifies the result.
+
+This is useful for:
+
+- Replacing hard-coded values and one-off markup with existing tokens and shared components.
+- Merging near-duplicate components and deciding what should become reusable.
+- Catching inconsistent states, form patterns, wording, and formatting across screens.
+- Getting an evidence-backed plan before any edit, or an audit-only report.
+
+Invoke it directly, optionally naming a screen, feature, or diff as the scope. It is user-invoked, so agents should not automatically start this workflow unless you request it.
 
 ### Productivity
 
